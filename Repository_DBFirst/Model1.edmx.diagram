@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="3ece218418f7464ca519364214a7cab9" Name="Diagram1">
+        <EntityTypeShape EntityType="Lab3_DBModel.comments" Width="1.5" PointX="7.5" PointY="8.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="Lab3_DBModel.content" Width="1.5" PointX="5.25" PointY="8.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Lab3_DBModel.content_ratings" Width="1.5" PointX="9.5" PointY="8.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="Lab3_DBModel.content_views" Width="1.5" PointX="6.875" PointY="5.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Lab3_DBModel.roles" Width="1.5" PointX="0.75" PointY="7.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Lab3_DBModel.subscriptions" Width="1.5" PointX="5.25" PointY="12.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Lab3_DBModel.tags" Width="1.5" PointX="7.75" PointY="12.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Lab3_DBModel.users" Width="1.5" PointX="3" PointY="6.75" IsExpanded="true" />
+        <AssociationConnector Association="Lab3_DBModel.FK_comments_content" ManuallyRouted="false" />
+        <AssociationConnector Association="Lab3_DBModel.FK_comments_users" ManuallyRouted="false" />
+        <AssociationConnector Association="Lab3_DBModel.FK_content_users" ManuallyRouted="false" />
+        <AssociationConnector Association="Lab3_DBModel.FK_ratings_content" ManuallyRouted="false" />
+        <AssociationConnector Association="Lab3_DBModel.FK_views_content" ManuallyRouted="false" />
+        <AssociationConnector Association="Lab3_DBModel.FK_ratings_users" ManuallyRouted="false" />
+        <AssociationConnector Association="Lab3_DBModel.FK_views_users" ManuallyRouted="false" />
+        <AssociationConnector Association="Lab3_DBModel.FK_users_roles" ManuallyRouted="false" />
+        <AssociationConnector Association="Lab3_DBModel.FK_subscriptions_users" ManuallyRouted="false" />
+        <AssociationConnector Association="Lab3_DBModel.content_tags" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Repository_DBFirst", "Repository_DBFirst\Repository_DBFirst.csproj", "{883AD74C-86EA-487E-A3DC-C209C2056AE5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NivelAccesDate_DBFirst", "NivelAccesDate_DBFirst\NivelAccesDate_DBFirst.csproj", "{822176BD-ED40-493F-B414-61D47116BD9A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleTestApp", "ConsoleTestApp\ConsoleTestApp.csproj", "{2644D09A-0515-4057-917F-C1B4A7DD7AF0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{883AD74C-86EA-487E-A3DC-C209C2056AE5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{883AD74C-86EA-487E-A3DC-C209C2056AE5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{883AD74C-86EA-487E-A3DC-C209C2056AE5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{883AD74C-86EA-487E-A3DC-C209C2056AE5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{822176BD-ED40-493F-B414-61D47116BD9A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{822176BD-ED40-493F-B414-61D47116BD9A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{822176BD-ED40-493F-B414-61D47116BD9A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{822176BD-ED40-493F-B414-61D47116BD9A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2644D09A-0515-4057-917F-C1B4A7DD7AF0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2644D09A-0515-4057-917F-C1B4A7DD7AF0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2644D09A-0515-4057-917F-C1B4A7DD7AF0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2644D09A-0515-4057-917F-C1B4A7DD7AF0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
